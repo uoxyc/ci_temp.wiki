@@ -3,12 +3,13 @@
 
 to use ci*-temperature pleace welcome to uoxyc ci-temp: https://github.com/uoxyc/ci_temp/wiki/     
 
-[barionleg ci-temp](https://github.com/barionleg/ci_temp/wiki) template with a live                                                                                                                       :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+[barionleg ci-temp](https://github.com/barionleg/ci_temp/wiki) template with a live                                                                                                                       
 
-*ci = ©° Celsiuuooooooooooooooooooooooooooooooooooooos
+*ci = ©° Celsius
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1d875663-3b6c-4045-84ec-05351deac470" />
+# ci_temp [Re-template](https://github.com/uoxyc/ci_temp/generate) 
 
+<img width="534" height="406" alt="image" src="https://raw.githubusercontent.com/uoxyc/ci_temp/refs/heads/gh-pages/images/ci-temp.gif" />
 
 ___
 ___
