@@ -2,4 +2,4 @@
 
 [.gif = fig. image](https://raw.githubusercontent.com/uoxyc/ci_temp/refs/heads/gh-pages/images/ci-temp.gif) 
 
-<img width="1134" height="906" alt="image" src="https://github.com/user-attachments/assets/3a495f6a-d87d-4ac3-bdc5-613345995a20" />
+<img width="595" height="452" alt="image" src="https://github.com/user-attachments/assets/f716e385-0442-424f-a193-537ae9ce2f3d" />
