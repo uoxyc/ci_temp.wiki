@@ -7,6 +7,12 @@ barionleg ci-temp template with a live                                          
 
 *ci = ©° Celsiuuooooooooooooooooooooooooooooooooooooos
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1d875663-3b6c-4045-84ec-05351deac470" />
+
+
+___
+___
+
 
 # ბარიოგენეზისი ბარიოსინთეზი დვორდგინალი Physic Chemie Ski enad dialect Py_C_Ckuü, ღРублияჼ (ღრუბლიური და ₽_რუბიჼ) ₽_RussiAჼ DB'ord Русский ფიზიქიმიის შესახებ
 
